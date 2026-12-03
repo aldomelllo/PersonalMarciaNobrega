@@ -4,16 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Márcia Nobre | Treinamento Personalizado &amp; Reabilitação em Porto Velho - RO</title>
-  <meta name="description" content="Personal Trainer em Porto Velho - RO (Av. Rio Madeira, 3288). Especialista em Treinamento Funcional, Reabilitação, Emagrecimento e Hipertrofia. Nota 5.0 no Google (164 avaliações)." />
+  <meta name="description" content="Treinamento Personalizado, Treinamento Funcional e Reabilitação em Porto Velho - RO com Márcia Nobre Personal Trainer. Atendimento individualizado na Av. Rio Madeira, 3288. Nota 5.0 ★ (164 avaliações no Google)." />
   <meta name="theme-color" content="#0D0B12" />
 
-  <!-- Favicon Inline em SVG fiel à marca Márcia Nobre sobre fundo escuro sofisticado -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230D0B12'/%3E%3Cpath d='M32 22A32 32 0 1 0 68 22' fill='none' stroke='%2318BEB8' stroke-width='5' stroke-linecap='round'/%3E%3Cpolygon points='50,12 55,15 50,24 45,15' fill='%2318BEB8'/%3E%3Cpath d='M33 27Q50 35 67 27Q50 32 33 27Z' fill='%23A5EFEA'/%3E%3Cpath d='M42 36L58 43L46 53Q53 66 41 82Q47 64 38 51L51 42Z' fill='%23A5EFEA'/%3E%3C/svg%3E" />
+  <!-- Favicon Inline em SVG Oficial Márcia Nobre (Turquesa #18BEB8 / Obsidiana #0D0B12) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230D0B12'/%3E%3Cpath d='M33 27 A28 28 0 1 0 67 27' fill='none' stroke='%2318BEB8' stroke-width='5.5' stroke-linecap='round'/%3E%3Cpath d='M36 22 Q50 28 64 22 Q50 24 36 22 Z' fill='%23A5EFEA'/%3E%3Cpath d='M42 33 C55 36, 62 56, 46 76 C53 58, 49 44, 38 38 Z' fill='%2318BEB8'/%3E%3Ccircle cx='50' cy='15' r='4' fill='%2318BEB8'/%3E%3C/svg%3E" />
 
-  <!-- Google Fonts: Montserrat (títulos geométricos) + Plus Jakarta Sans (leitura limpa) -->
+  <!-- Google Fonts: Montserrat (títulos atléticos de impacto) + Plus Jakarta Sans (leitura limpa) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -22,19 +22,18 @@
       theme: {
         extend: {
           colors: {
-            fit: {
+            mn: {
               obsidian: '#0D0B12',
-              night: '#14121C',
+              dark: '#14121C',
               card: '#1A1726',
-              border: '#2A263A',
-              teal: '#0E6E6B',
-              turq: '#18BEB8',
-              turqBright: '#2CE0D9',
+              border: '#2B273A',
+              teal: '#18BEB8',
+              tealBright: '#3EE2DC',
+              tealDeep: '#0E6E6B',
               aqua: '#A5EFEA',
               gold: '#D4AF37',
-              goldBright: '#F3D066',
-              ivory: '#F8F7FA',
-              muted: '#A39EB5'
+              ivory: '#F8FAFC',
+              muted: '#9CA3AF'
             }
           },
           fontFamily: {
@@ -42,9 +41,9 @@
             sans: ['"Plus Jakarta Sans"', 'sans-serif']
           },
           boxShadow: {
-            'turq-glow': '0 14px 32px -6px rgba(24, 190, 184, 0.36)',
-            'gold-glow': '0 10px 26px -6px rgba(212, 175, 55, 0.25)',
-            'studio': '0 22px 48px -15px rgba(0, 0, 0, 0.78)'
+            'teal-glow': '0 14px 36px -6px rgba(24, 190, 184, 0.35)',
+            'teal-border': '0 0 0 1px rgba(24, 190, 184, 0.45), 0 24px 48px -15px rgba(0, 0, 0, 0.85)',
+            'premium': '0 24px 50px -15px rgba(0, 0, 0, 0.85)'
           }
         }
       }
@@ -52,45 +51,45 @@
   </script>
 
   <style>
-    /* Fundo escuro sofisticado (Preto Obsidiana) com brilhos sutis em Verde-Turquesa e Dourado */
+    /* Fundo Dark Sophisticated com iluminação ambiente turquesa da marca */
     body {
       background-color: #0D0B12;
-      color: #F8F7FA;
+      color: #F8FAFC;
       background-image:
-        radial-gradient(circle at 82% 10%, rgba(24, 190, 184, 0.13) 0%, transparent 45%),
-        radial-gradient(circle at 12% 45%, rgba(212, 175, 55, 0.06) 0%, transparent 50%),
-        radial-gradient(circle at 85% 85%, rgba(14, 110, 107, 0.14) 0%, transparent 45%);
+        radial-gradient(circle at 80% 10%, rgba(24, 190, 184, 0.13) 0%, transparent 45%),
+        radial-gradient(circle at 12% 45%, rgba(14, 110, 107, 0.09) 0%, transparent 50%),
+        radial-gradient(circle at 85% 85%, rgba(24, 190, 184, 0.08) 0%, transparent 45%);
     }
 
-    /* Botão principal em Verde-Turquesa da Marca */
-    .btn-turq {
-      background: linear-gradient(135deg, #2CE0D9 0%, #18BEB8 55%, #0E6E6B 100%);
-      color: #062423;
-      transition: all 0.25s ease;
+    /* Botão principal em Turquesa Oficial da Marca */
+    .btn-teal {
+      background: linear-gradient(135deg, #3EE2DC 0%, #18BEB8 55%, #0E6E6B 100%);
+      color: #071A19;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    .btn-turq:hover {
+    .btn-teal:hover {
       transform: translateY(-2px);
-      box-shadow: 0 14px 32px -6px rgba(24, 190, 184, 0.50);
-      filter: brightness(1.06);
+      box-shadow: 0 16px 34px -6px rgba(24, 190, 184, 0.5);
+      filter: brightness(1.05);
     }
 
-    /* Card glassmorphic escuro elegante */
-    .studio-card {
-      background: rgba(26, 23, 38, 0.88);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(42, 38, 58, 0.95);
+    /* Card Glassmorphic Escuro */
+    .luxury-card {
+      background: linear-gradient(180deg, rgba(26, 23, 38, 0.94) 0%, rgba(20, 18, 28, 0.96) 100%);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(43, 39, 58, 0.95);
       transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
     }
-    .studio-card:hover {
+    .luxury-card:hover {
       border-color: rgba(24, 190, 184, 0.55);
       transform: translateY(-4px);
-      box-shadow: 0 22px 44px -15px rgba(24, 190, 184, 0.16);
+      box-shadow: 0 24px 48px -15px rgba(24, 190, 184, 0.14);
     }
 
-    /* Animação de entrada ao rolar */
+    /* Animação Reveal ao rolar */
     .reveal {
       opacity: 0;
-      transform: translateY(22px);
+      transform: translateY(24px);
       transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
     }
     .reveal.visible {
@@ -99,68 +98,71 @@
     }
 
     /* Pulso no botão flutuante do WhatsApp */
-    @keyframes waFitPulse {
+    @keyframes waTealPulse {
       0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45); }
       70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
     }
     .whatsapp-float {
-      animation: waFitPulse 2.7s infinite;
+      animation: waTealPulse 2.7s infinite;
     }
   </style>
 </head>
-<body class="font-sans antialiased selection:bg-fit-turq selection:text-fit-obsidian overflow-x-hidden">
+<body class="font-sans antialiased selection:bg-mn-teal selection:text-mn-obsidian overflow-x-hidden">
 
-  <!-- ==================== 1. HEADER FIXO COM A MARCA OFICIAL ==================== -->
-  <header class="fixed top-0 inset-x-0 z-50 bg-fit-obsidian/92 backdrop-blur-lg border-b border-fit-border/80">
+  <!-- ==================== 1. HEADER FIXO DE ALTO PADRÃO ==================== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-mn-obsidian/90 backdrop-blur-xl border-b border-mn-border/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
       
-      <!-- Logo Oficial Vetorizada (Silhueta em Movimento + MÁRCIA NOBRE TREINAMENTO PERSONALIZADO) -->
-      <a href="#inicio" class="flex items-center group focus:outline-none" aria-label="Márcia Nobre - Treinamento Personalizado">
-        <svg viewBox="0 0 385 96" class="h-12 sm:h-14 w-auto group-hover:scale-[1.02] transition-transform" role="img" aria-label="Logo Márcia Nobre Treinamento Personalizado">
-          <!-- Emblema Circular com Figura Humana Estilizada em Movimento -->
-          <g transform="translate(8, 6)">
-            <path d="M 24 14 A 36 36 0 1 0 60 14" fill="none" stroke="#18BEB8" stroke-width="4.8" stroke-linecap="round" />
-            <polygon points="42,3 47,7 42,15 37,7" fill="#18BEB8" />
-            <path d="M 19 20 Q 42 29 65 20 Q 42 25 19 20 Z" fill="#A5EFEA" />
-            <path d="M 33 27 L 54 36 L 41 48 Q 51 62 35 80 Q 43 60 32 46 L 45 36 Z" fill="#18BEB8" />
-            <path d="M 30 28 L 49 36 L 37 47 Q 46 61 33 79 Q 40 60 29 46 L 41 36 Z" fill="#A5EFEA" />
-          </g>
-
-          <!-- Tipografia Oficial -->
-          <text x="104" y="48" font-family="'Montserrat', sans-serif" font-weight="700" font-size="31" fill="#18BEB8" letter-spacing="0.8">
-            MÁRCIA NOBRE
-          </text>
-          <text x="105" y="68" font-family="'Montserrat', sans-serif" font-weight="500" font-size="13.5" fill="#A5EFEA" letter-spacing="1.45">
-            TREINAMENTO PERSONALIZADO
-          </text>
-        </svg>
+      <!-- Logotipo Oficial Márcia Nobre - Treinamento Personalizado (logo.png + SVG fiel) -->
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none" aria-label="Márcia Nobre Treinamento Personalizado">
+        <img
+          src="logo.png"
+          onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+          alt="Logo Oficial Márcia Nobre - Treinamento Personalizado"
+          class="h-12 sm:h-14 w-auto object-contain group-hover:scale-105 transition-transform"
+        />
+        <div class="hidden flex items-center gap-3">
+          <svg viewBox="0 0 430 135" class="h-12 sm:h-13 w-auto" role="img" aria-label="Márcia Nobre Treinamento Personalizado">
+            <!-- Gota superior -->
+            <path d="M58 10 C63 10, 66 13, 63 19 L59 27 L55 19 C52 13, 55 10, 58 10 Z" fill="#0DB5B0" />
+            <!-- Traço superior fluido -->
+            <path d="M32 32 C46 39, 72 39, 86 30 C72 35, 48 34, 34 29 C30 28, 29 31, 32 32 Z" fill="#9AECE8" />
+            <!-- Arco esquerdo orgânico -->
+            <path d="M29 37 C11 54, 11 94, 38 112 C51 120, 62 110, 61 90 C60 103, 52 108, 41 102 C20 90, 19 56, 33 41 C35 38, 32 35, 29 37 Z" fill="#0DB5B0" />
+            <!-- Arco direito orgânico -->
+            <path d="M88 36 C108 53, 109 95, 81 114 C75 118, 69 120, 67 119 C82 109, 98 86, 94 59 C92 48, 87 41, 84 38 C82 36, 85 34, 88 36 Z" fill="#0DB5B0" />
+            <!-- Silhueta central em Z/S fluido -->
+            <path d="M40 38 C53 41, 64 50, 69 62 C61 57, 52 54, 43 54 C63 63, 74 88, 56 116 C64 93, 57 69, 38 57 C36 55, 37 51, 41 51 L60 52 C54 46, 46 42, 39 40 Z" fill="#0DB5B0" />
+            <path d="M45 56 C61 65, 69 89, 55 115 C63 94, 57 71, 45 56 Z" fill="#9AECE8" />
+            <!-- Tipografia Oficial -->
+            <text x="122" y="76" font-family="'Montserrat', sans-serif" font-weight="800" font-size="33" fill="#0DB5B0" letter-spacing="0.5">MÁRCIA NOBRE</text>
+            <text x="155" y="100" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="13.5" fill="#18BEB8" letter-spacing="1.2">TREINAMENTO PERSONALIZADO</text>
+          </svg>
+        </div>
       </a>
 
       <!-- Navegação Desktop -->
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-fit-muted">
-        <a href="#inicio" class="hover:text-fit-turqBright transition-colors">Início</a>
-        <a href="#especialidades" class="hover:text-fit-turqBright transition-colors">Modalidades</a>
-        <a href="#metodologia" class="hover:text-fit-turqBright transition-colors">Metodologia</a>
-        <a href="#avaliacoes" class="hover:text-fit-turqBright transition-colors">164 Avaliações ★</a>
-        <a href="#agendamento" class="hover:text-fit-turqBright transition-colors">Agendar Avaliação</a>
-        <a href="#localizacao" class="hover:text-fit-turqBright transition-colors">Localização</a>
+      <nav class="hidden lg:flex items-center gap-7 text-xs font-bold uppercase tracking-wider text-mn-muted">
+        <a href="#metodologia" class="hover:text-mn-tealBright transition-colors">Metodologia</a>
+        <a href="#programas" class="hover:text-mn-tealBright transition-colors">Programas</a>
+        <a href="#autoridade" class="hover:text-mn-tealBright transition-colors">Autoridade &amp; Mídia</a>
+        <a href="#avaliacoes" class="hover:text-mn-tealBright transition-colors">Avaliações (164)</a>
+        <a href="#agendamento" class="hover:text-mn-tealBright transition-colors">Avaliação Física</a>
+        <a href="#localizacao" class="hover:text-mn-tealBright transition-colors">Porto Velho</a>
       </nav>
 
-      <!-- CTA WhatsApp + Menu Mobile -->
+      <!-- CTA Direto + Menu Mobile -->
       <div class="flex items-center gap-3">
-        <a href="https://wa.me/5569993267786?text=Ol%C3%A1%2C%20M%C3%A1rcia%20Nobre!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o%20f%C3%ADsica."
-           target="_blank" rel="noopener noreferrer"
-           class="btn-turq font-display font-bold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-full inline-flex items-center gap-2 shadow-turq-glow">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+        <a href="#agendamento"
+           class="btn-teal font-display font-extrabold text-xs sm:text-sm px-4 sm:px-6 py-2.5 rounded-full inline-flex items-center gap-2 shadow-teal-glow">
+          <span>Agendar Avaliação</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
           </svg>
-          <span class="hidden sm:inline">Agendar Avaliação</span>
-          <span class="sm:hidden">Agendar</span>
         </a>
 
-        <!-- Menu Mobile -->
         <button id="mobile-menu-btn" type="button" aria-label="Abrir menu"
-                class="lg:hidden p-2.5 rounded-full bg-fit-card border border-fit-border text-fit-ivory hover:border-fit-turq transition-colors">
+                class="lg:hidden p-2.5 rounded-full bg-mn-card border border-mn-border text-mn-ivory hover:border-mn-teal transition-colors">
           <svg id="icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
@@ -172,123 +174,165 @@
     </div>
 
     <!-- Menu Mobile Dropdown -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-fit-night border-b border-fit-border px-6 py-5 space-y-3">
-      <a href="#inicio" class="mobile-link block py-2 text-base font-semibold text-fit-ivory hover:text-fit-turqBright">Início</a>
-      <a href="#especialidades" class="mobile-link block py-2 text-base font-semibold text-fit-ivory hover:text-fit-turqBright">Modalidades &amp; Treinos</a>
-      <a href="#metodologia" class="mobile-link block py-2 text-base font-semibold text-fit-ivory hover:text-fit-turqBright">Metodologia &amp; Mídia</a>
-      <a href="#avaliacoes" class="mobile-link block py-2 text-base font-semibold text-fit-goldBright">164 Avaliações 5.0 ★</a>
-      <a href="#agendamento" class="mobile-link block py-2 text-base font-semibold text-fit-turqBright">Agendar Avaliação Física</a>
-      <a href="#localizacao" class="mobile-link block py-2 text-base font-semibold text-fit-ivory hover:text-fit-turqBright">Localização • Av. Rio Madeira</a>
+    <div id="mobile-menu" class="hidden lg:hidden bg-mn-dark border-b border-mn-border px-6 py-5 space-y-3">
+      <a href="#metodologia" class="mobile-link block py-2 text-sm font-bold uppercase tracking-wider text-mn-ivory hover:text-mn-tealBright">Metodologia Individualizada</a>
+      <a href="#programas" class="mobile-link block py-2 text-sm font-bold uppercase tracking-wider text-mn-ivory hover:text-mn-tealBright">Programas de Treino</a>
+      <a href="#autoridade" class="mobile-link block py-2 text-sm font-bold uppercase tracking-wider text-mn-ivory hover:text-mn-tealBright">Autoridade &amp; Entrevista TV</a>
+      <a href="#avaliacoes" class="mobile-link block py-2 text-sm font-bold uppercase tracking-wider text-mn-ivory hover:text-mn-tealBright">164 Avaliações 5.0 ★</a>
+      <a href="#agendamento" class="mobile-link block py-2 text-sm font-bold uppercase tracking-wider text-mn-tealBright">Agendar Avaliação Física</a>
+      <a href="#localizacao" class="mobile-link block py-2 text-sm font-bold uppercase tracking-wider text-mn-ivory hover:text-mn-tealBright">Localização • Av. Rio Madeira</a>
     </div>
   </header>
 
-  <!-- ==================== 2. HERO SECTION DE ALTA PERFORMANCE ==================== -->
-  <section id="inicio" class="relative pt-32 pb-20 sm:pt-40 sm:pb-28 overflow-hidden">
-    <!-- Fundo atlético escuro elegante -->
-    <div class="absolute inset-0 z-0">
-      <img
-        src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=80"
-        onerror="this.onerror=null;this.src='https://placehold.co/1600x900/0D0B12/18BEB8?text=Marcia+Nobre+Treinamento+Personalizado';"
-        alt="Treinamento Funcional e Reabilitação com Márcia Nobre Personal Trainer em Porto Velho"
-        class="w-full h-full object-cover object-center opacity-25"
-      />
-      <div class="absolute inset-0 bg-gradient-to-r from-fit-obsidian via-fit-obsidian/92 to-fit-obsidian/65"></div>
-      <div class="absolute inset-0 bg-gradient-to-t from-fit-obsidian via-transparent to-fit-obsidian/80"></div>
-    </div>
+  <!-- ==================== 2. HERO SECTION SPLIT EDITORIAL (ESTILO CAPA DE IMPACTO) ==================== -->
+  <section id="inicio" class="relative pt-24 pb-16 sm:pt-32 sm:pb-24 min-h-[88vh] flex items-center overflow-hidden bg-mn-obsidian">
+    <!-- Recorte diagonal Turquesa Oficial da Marca no canto esquerdo (igual à referência aprovada) -->
+    <div class="hidden lg:block pointer-events-none absolute inset-y-0 left-0 w-[26%] bg-gradient-to-b from-mn-teal to-mn-tealDeep" style="clip-path: polygon(0 0, 58% 0, 100% 100%, 0% 100%);"></div>
+    <div class="pointer-events-none absolute top-1/3 right-1/4 w-[440px] h-[440px] bg-mn-teal/10 rounded-full blur-[130px]"></div>
 
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
         
-        <!-- Coluna Principal -->
-        <div class="lg:col-span-7 reveal">
-          <!-- Selo Google 5.0 (164 avaliações reais) -->
-          <div class="inline-flex flex-wrap items-center gap-2.5 bg-fit-card/95 border border-fit-gold/40 px-4 py-2 rounded-full mb-7 shadow-md">
-            <span class="text-fit-goldBright font-extrabold text-sm">5.0 ★ no Google</span>
-            <span class="text-xs font-semibold text-fit-ivory">(164 avaliações)</span>
-            <span class="text-fit-border">•</span>
-            <span class="text-xs font-semibold text-fit-turqBright">Porto Velho - RO</span>
-          </div>
-
-          <h1 class="font-display text-4xl sm:text-5xl lg:text-[56px] font-black tracking-tight text-fit-ivory leading-[1.08]">
-            Treinamento <span class="text-fit-turqBright">personalizado</span> com ciência, saúde e movimento livre de dores.
-          </h1>
-
-          <div class="w-24 h-1.5 bg-gradient-to-r from-fit-turqBright to-fit-gold rounded-full my-6"></div>
-
-          <p class="text-base sm:text-lg text-fit-muted leading-relaxed max-w-2xl mb-9">
-            Especialista em <strong class="text-fit-ivory">Treinamento Funcional e Reabilitação</strong> em Porto Velho. Atendimento presencial individualizado na <strong class="text-fit-ivory">Av. Rio Madeira</strong> e consultoria online personalizada para você conquistar força, equilíbrio e qualidade de vida.
-          </p>
-
-          <!-- CTAs Principais -->
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-            <a href="#agendamento"
-               class="btn-turq font-display font-bold px-8 py-4 rounded-full inline-flex items-center justify-center gap-3 text-base shadow-turq-glow">
-              <span>Agendar Minha Avaliação</span>
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
-            </a>
-
-            <a href="#especialidades"
-               class="px-7 py-4 rounded-full bg-fit-card/90 border border-fit-border hover:border-fit-turq text-fit-ivory font-display font-bold text-base inline-flex items-center justify-center gap-2 transition-all">
-              <span>Conhecer Programas</span>
-            </a>
+        <!-- Coluna Esquerda: Foto Oficial da Márcia Nobre em Alta Definição sem poluição por cima -->
+        <div class="lg:col-span-5 reveal">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <div class="relative rounded-[2rem] overflow-hidden bg-[#14121C] border border-white/10 shadow-[0_30px_70px_-15px_rgba(0,0,0,0.95)]">
+              <img
+                src="fotomarcia.png"
+                onerror="if(!this.dataset.triedIg){this.dataset.triedIg='1';this.src='fotomarcia.png';}"
+                alt="Márcia Nobre - Treinamento Personalizado"
+                class="w-full h-[460px] sm:h-[560px] object-cover object-top"
+              />
+              <!-- Degradê limpo apenas na base para fusão com o fundo escuro -->
+              <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0D0B12] to-transparent"></div>
+            </div>
           </div>
         </div>
 
-        <!-- Coluna Direita: Card de Autoridade & Marca Oficial -->
-        <div class="lg:col-span-5 reveal">
-          <div class="studio-card rounded-3xl p-6 sm:p-8 border-fit-turq/35 shadow-studio relative overflow-hidden">
-            
-            <!-- Bloco da Marca Oficial em destaque -->
-            <div class="bg-fit-teal rounded-2xl p-4 mb-6 border border-fit-turq/40 flex items-center justify-center">
-              <svg viewBox="0 0 385 96" class="h-12 w-auto" role="img" aria-label="Márcia Nobre Treinamento Personalizado">
-                <g transform="translate(8, 6)">
-                  <path d="M 24 14 A 36 36 0 1 0 60 14" fill="none" stroke="#18BEB8" stroke-width="4.8" stroke-linecap="round" />
-                  <polygon points="42,3 47,7 42,15 37,7" fill="#18BEB8" />
-                  <path d="M 19 20 Q 42 29 65 20 Q 42 25 19 20 Z" fill="#A5EFEA" />
-                  <path d="M 33 27 L 54 36 L 41 48 Q 51 62 35 80 Q 43 60 32 46 L 45 36 Z" fill="#18BEB8" />
-                  <path d="M 30 28 L 49 36 L 37 47 Q 46 61 33 79 Q 40 60 29 46 L 41 36 Z" fill="#A5EFEA" />
-                </g>
-                <text x="104" y="48" font-family="'Montserrat', sans-serif" font-weight="700" font-size="31" fill="#18BEB8" letter-spacing="0.8">
-                  MÁRCIA NOBRE
-                </text>
-                <text x="105" y="68" font-family="'Montserrat', sans-serif" font-weight="500" font-size="13.5" fill="#18BEB8" letter-spacing="1.45">
-                  TREINAMENTO PERSONALIZADO
-                </text>
-              </svg>
+        <!-- Coluna Direita: Tipografia Limpa e Imponente -->
+        <div class="lg:col-span-7 reveal lg:pl-4">
+          <!-- Linha + Identificação da Treinadora -->
+          <div class="flex items-center gap-3.5 mb-4">
+            <span class="w-10 h-1 bg-mn-teal rounded-full"></span>
+            <span class="font-display text-xs sm:text-sm font-extrabold uppercase tracking-[0.22em] text-mn-tealBright">
+              Márcia Nobre • Treinamento Personalizado
+            </span>
+          </div>
+
+          <!-- Título Principal Limpo em Duas Cores -->
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[56px] font-black uppercase tracking-tight leading-[1.06]">
+            <span class="text-mn-tealBright block">Treinamento funcional</span>
+            <span class="text-mn-ivory block mt-1">e reabilitação com ciência.</span>
+          </h1>
+
+          <!-- Descrição Direta e Enxuta -->
+          <p class="text-base sm:text-lg text-mn-muted leading-relaxed max-w-xl mt-6 mb-9">
+            Acompanhamento individualizado em Porto Velho para quem busca emagrecimento saudável, ganho de força, prevenção de lesões e qualidade de vida — com protocolos seguros e adaptados ao seu corpo.
+          </p>
+
+          <!-- Botões Estilo Pílula com Ícone Circular -->
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="https://wa.me/5569993267786?text=Ol%C3%A1%2C%20M%C3%A1rcia%20Nobre!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o%20f%C3%ADsica."
+               target="_blank" rel="noopener noreferrer"
+               class="group inline-flex items-center gap-4 pl-7 pr-2.5 py-2.5 rounded-full border-2 border-mn-teal bg-mn-obsidian/85 hover:bg-mn-teal text-mn-ivory hover:text-mn-obsidian font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 shadow-teal-glow">
+              <span>Falar com a Márcia</span>
+              <span class="w-10 h-10 rounded-full bg-mn-teal group-hover:bg-mn-obsidian text-mn-obsidian group-hover:text-mn-tealBright flex items-center justify-center transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+              </span>
+            </a>
+
+            <a href="#programas"
+               class="px-7 py-4 rounded-full bg-mn-card/85 border border-mn-border hover:border-mn-teal text-mn-ivory font-display font-bold text-xs sm:text-sm uppercase tracking-wider transition-all">
+              Ver Programas
+            </a>
+          </div>
+
+          <!-- Prova Social Discreta e Elegante (Nota 5.0 com 164 avaliações reais) -->
+          <div class="flex flex-wrap items-center gap-6 mt-10 pt-7 border-t border-mn-border/70 text-xs sm:text-sm">
+            <div class="flex items-center gap-2">
+              <span class="text-mn-gold font-black text-base">5.0 ★</span>
+              <span class="text-mn-ivory font-bold">164 avaliações no Google</span>
+            </div>
+            <span class="text-mn-border">•</span>
+            <span class="text-mn-muted">Av. Rio Madeira, 3288 • Porto Velho - RO</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. METODOLOGIA INDIVIDUALIZADA ==================== -->
+  <section id="metodologia" class="py-20 sm:py-28 bg-mn-dark/90 border-y border-mn-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-6 space-y-6 reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-mn-tealBright">Saúde, Força &amp; Movimento</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-black text-mn-ivory leading-tight">
+            Treino desenhado para o <span class="text-mn-tealBright">seu corpo</span> e sua história.
+          </h2>
+
+          <p class="text-base sm:text-lg font-medium text-mn-ivory/95 leading-relaxed">
+            Cada aluno possui uma estrutura articular, histórico de lesões, rotina e objetivos únicos. Por isso, não aplicamos fichas genéricas.
+          </p>
+
+          <p class="text-sm sm:text-base text-mn-muted leading-relaxed">
+            Como especialista em <strong class="text-mn-ivory">Treinamento Funcional e Reabilitação</strong>, a Márcia Nobre combina avaliação postural, mobilidade articular, fortalecimento do core e progressão segura de cargas para que você evolua sem dores e com resultados duradouros.
+          </p>
+
+          <div class="p-5 rounded-2xl bg-mn-card border-l-4 border-mn-teal">
+            <p class="font-display font-bold text-base text-mn-ivory">
+              "Treinar com inteligência é respeitar os limites atuais do corpo enquanto construímos força, autonomia e saúde para a vida inteira."
+            </p>
+          </div>
+        </div>
+
+        <!-- 3 Pilares da Metodologia -->
+        <div class="lg:col-span-6 reveal">
+          <div class="luxury-card rounded-3xl p-7 sm:p-10 border-mn-teal/30 space-y-5">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-mn-tealBright">Etapas do Acompanhamento</span>
+              <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-mn-ivory mt-1">Como Funciona</h3>
             </div>
 
             <div class="space-y-4">
-              <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-fit-obsidian/70 border border-fit-border">
-                <span class="w-9 h-9 rounded-xl bg-fit-turq/15 text-fit-turqBright font-display font-extrabold flex items-center justify-center flex-shrink-0 text-sm">01</span>
+              <div class="p-4 rounded-2xl bg-mn-obsidian/80 border border-mn-border flex items-start gap-4">
+                <span class="w-9 h-9 rounded-xl bg-mn-teal/15 text-mn-tealBright font-display font-black flex items-center justify-center flex-shrink-0">01</span>
                 <div>
-                  <h3 class="text-sm font-bold text-fit-ivory">Treinamento Funcional &amp; Reabilitação</h3>
-                  <p class="text-xs text-fit-muted mt-0.5">Fortalecimento articular, prevenção de dores e recuperação funcional segura.</p>
+                  <h4 class="text-sm font-bold text-mn-ivory">Avaliação Física &amp; Postural Completa</h4>
+                  <p class="text-xs sm:text-sm text-mn-muted mt-1 leading-relaxed">
+                    Mapeamos mobilidade, estabilidade articular, composição corporal e eventuais desconfortos antes de prescrever qualquer exercício.
+                  </p>
                 </div>
               </div>
 
-              <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-fit-obsidian/70 border border-fit-border">
-                <span class="w-9 h-9 rounded-xl bg-fit-gold/15 text-fit-goldBright font-display font-extrabold flex items-center justify-center flex-shrink-0 text-sm">02</span>
+              <div class="p-4 rounded-2xl bg-mn-obsidian/80 border border-mn-border flex items-start gap-4">
+                <span class="w-9 h-9 rounded-xl bg-mn-teal/15 text-mn-tealBright font-display font-black flex items-center justify-center flex-shrink-0">02</span>
                 <div>
-                  <h3 class="text-sm font-bold text-fit-ivory">Avaliação Física &amp; Postural Completa</h3>
-                  <p class="text-xs text-fit-muted mt-0.5">Mapeamento individual antes de prescrição de qualquer série ou carga.</p>
+                  <h4 class="text-sm font-bold text-mn-ivory">Periodização Individualizada</h4>
+                  <p class="text-xs sm:text-sm text-mn-muted mt-1 leading-relaxed">
+                    Sessões dinâmicas que integram força, resistência cardiovascular, equilíbrio e consciência corporal com correção técnica em tempo real.
+                  </p>
                 </div>
               </div>
 
-              <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-fit-obsidian/70 border border-fit-border">
-                <span class="w-9 h-9 rounded-xl bg-fit-turq/15 text-fit-turqBright font-display font-extrabold flex items-center justify-center flex-shrink-0 text-sm">03</span>
+              <div class="p-4 rounded-2xl bg-mn-obsidian/80 border border-mn-border flex items-start gap-4">
+                <span class="w-9 h-9 rounded-xl bg-mn-teal/15 text-mn-tealBright font-display font-black flex items-center justify-center flex-shrink-0">03</span>
                 <div>
-                  <h3 class="text-sm font-bold text-fit-ivory">164 Avaliações 5.0 ★ no Google</h3>
-                  <p class="text-xs text-fit-muted mt-0.5">Referência em resultados e atendimento humanizado em Porto Velho - RO.</p>
+                  <h4 class="text-sm font-bold text-mn-ivory">Evolução Contínua &amp; Sem Lesões</h4>
+                  <p class="text-xs sm:text-sm text-mn-muted mt-1 leading-relaxed">
+                    Reavaliações periódicas para ajustar cargas, celebrar conquistas e manter você motivado em cada etapa da jornada.
+                  </p>
                 </div>
               </div>
             </div>
 
-            <div class="mt-6 pt-5 border-t border-fit-border flex items-center justify-between text-xs">
-              <span class="text-fit-muted">Av. Rio Madeira, 3288 • PVH</span>
-              <a href="https://linktr.ee/MarciaNobre" target="_blank" rel="noopener noreferrer" class="text-fit-turqBright font-bold hover:underline">
-                linktr.ee/MarciaNobre →
+            <div class="pt-2">
+              <a href="#agendamento" class="btn-teal w-full py-4 px-6 rounded-full font-display font-extrabold text-sm text-center block shadow-teal-glow">
+                Agendar Minha Avaliação Física
               </a>
             </div>
           </div>
@@ -298,178 +342,90 @@
     </div>
   </section>
 
-  <!-- ==================== 3. MODALIDADES & PROGRAMAS DE TREINO ==================== -->
-  <section id="especialidades" class="py-20 sm:py-28 bg-fit-night/80 border-y border-fit-border">
+  <!-- ==================== 4. PROGRAMAS DE TREINAMENTO ==================== -->
+  <section id="programas" class="py-20 sm:py-28">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
-      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
-        <span class="text-xs font-bold uppercase tracking-[0.24em] text-fit-turqBright">Programas Personalizados</span>
-        <h2 class="font-display text-3xl sm:text-5xl font-black text-fit-ivory mt-2">
-          Treinos sob medida para o seu objetivo
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-mn-tealBright">Especialidades</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-black text-mn-ivory mt-2">
+          Programas de Treinamento
         </h2>
-        <p class="text-sm sm:text-base text-fit-muted mt-3">
-          Cada protocolo é desenhado respeitando sua individualidade biológica, rotina e histórico clínico.
+        <p class="text-sm sm:text-base text-mn-muted mt-3">
+          Escolha o foco principal do seu objetivo e agende uma avaliação para montarmos seu plano personalizado.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         
         <!-- Programa 1: Treinamento Funcional -->
-        <article class="studio-card rounded-3xl p-7 flex flex-col justify-between reveal">
+        <article class="luxury-card rounded-3xl p-7 flex flex-col justify-between reveal">
           <div>
-            <div class="flex items-center justify-between mb-5">
-              <span class="w-12 h-12 rounded-2xl bg-fit-turq/15 border border-fit-turq/30 text-fit-turqBright flex items-center justify-center">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
-                </svg>
-              </span>
-              <span class="px-3 py-1 rounded-full bg-fit-turq/15 text-fit-turqBright text-xs font-bold">Especialidade</span>
-            </div>
-            <h3 class="font-display text-2xl font-extrabold text-fit-ivory mb-2.5">Treinamento Funcional</h3>
-            <p class="text-sm text-fit-muted leading-relaxed mb-5">
-              Exercícios integrados que desenvolvem força, equilíbrio, agilidade, coordenação motora e condicionamento cardiovascular aplicados aos movimentos do dia a dia.
+            <span class="inline-block px-3 py-1 rounded-full bg-mn-teal/15 text-mn-tealBright text-[11px] font-bold uppercase tracking-wider mb-5">
+              Condicionamento
+            </span>
+            <h3 class="font-display text-xl font-extrabold text-mn-ivory mb-2.5">Treinamento Funcional</h3>
+            <p class="text-sm text-mn-muted leading-relaxed mb-6">
+              Movimentos integrados que melhoram agilidade, força do core, resistência cardiorrespiratória e disposição para o dia a dia.
             </p>
-            <ul class="space-y-1.5 text-xs text-fit-ivory/85 border-t border-fit-border pt-4 mb-6">
-              <li>✓ Melhora postura, estabilidade do core e resistência</li>
-              <li>✓ Dinâmico, motivador e adaptado ao seu nível</li>
-            </ul>
           </div>
           <button type="button" data-program="Treinamento Funcional"
-                  class="choose-program-btn w-full py-3.5 px-5 rounded-full bg-fit-obsidian border border-fit-border hover:border-fit-turq text-fit-ivory hover:text-fit-turqBright font-display font-bold text-sm transition-colors">
-            Agendar Treinamento Funcional
+                  class="select-program-btn w-full py-3 px-4 rounded-full bg-mn-obsidian border border-mn-border hover:border-mn-teal text-mn-tealBright font-display font-bold text-xs uppercase tracking-wider transition-colors">
+            Selecionar Programa →
           </button>
         </article>
 
-        <!-- Programa 2: Reabilitação & Prevenção de Lesões -->
-        <article class="studio-card rounded-3xl p-7 border-2 border-fit-turq/55 flex flex-col justify-between relative reveal">
-          <span class="absolute -top-3 right-6 px-3.5 py-1 rounded-full bg-fit-gold text-fit-obsidian text-[11px] font-extrabold uppercase tracking-wider">
-            Saúde &amp; Movimento
+        <!-- Programa 2: Reabilitação & Prevenção -->
+        <article class="luxury-card rounded-3xl p-7 border-2 border-mn-teal/55 flex flex-col justify-between relative reveal">
+          <span class="absolute -top-3 right-6 px-3 py-1 rounded-full bg-mn-teal text-mn-obsidian text-[10px] font-extrabold uppercase tracking-wider">
+            Especialidade
           </span>
           <div>
-            <div class="flex items-center justify-between mb-5">
-              <span class="w-12 h-12 rounded-2xl bg-fit-gold/15 border border-fit-gold/30 text-fit-goldBright flex items-center justify-center">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                </svg>
-              </span>
-              <span class="px-3 py-1 rounded-full bg-fit-gold/15 text-fit-goldBright text-xs font-bold">Especialidade</span>
-            </div>
-            <h3 class="font-display text-2xl font-extrabold text-fit-ivory mb-2.5">Reabilitação &amp; Pós-Lesão</h3>
-            <p class="text-sm text-fit-muted leading-relaxed mb-5">
-              Protocolo seguro para quem possui dores na coluna, joelhos, ombros ou está em transição pós-fisioterapia, devolvendo mobilidade e força muscular sem sobrecarga.
+            <span class="inline-block px-3 py-1 rounded-full bg-mn-teal/15 text-mn-tealBright text-[11px] font-bold uppercase tracking-wider mb-5">
+              Saúde Articular
+            </span>
+            <h3 class="font-display text-xl font-extrabold text-mn-ivory mb-2.5">Reabilitação &amp; Pós-Lesão</h3>
+            <p class="text-sm text-mn-muted leading-relaxed mb-6">
+              Fortalecimento muscular seguro para coluna, joelhos, ombros e quadris, devolvendo estabilidade e confiança nos movimentos.
             </p>
-            <ul class="space-y-1.5 text-xs text-fit-ivory/85 border-t border-fit-border pt-4 mb-6">
-              <li>✓ Atenção rigorosa à biomecânica de cada movimento</li>
-              <li>✓ Retorno gradual e seguro às atividades físicas</li>
-            </ul>
           </div>
           <button type="button" data-program="Reabilitação & Prevenção de Lesões"
-                  class="choose-program-btn btn-turq w-full py-3.5 px-5 rounded-full font-display font-bold text-sm">
-            Agendar Avaliação de Reabilitação
+                  class="select-program-btn btn-teal w-full py-3 px-4 rounded-full font-display font-extrabold text-xs uppercase tracking-wider">
+            Selecionar Programa →
           </button>
         </article>
 
         <!-- Programa 3: Emagrecimento & Definição -->
-        <article class="studio-card rounded-3xl p-7 flex flex-col justify-between reveal">
+        <article class="luxury-card rounded-3xl p-7 flex flex-col justify-between reveal">
           <div>
-            <div class="flex items-center justify-between mb-5">
-              <span class="w-12 h-12 rounded-2xl bg-fit-turq/15 border border-fit-turq/30 text-fit-turqBright flex items-center justify-center">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z" />
-                </svg>
-              </span>
-              <span class="px-3 py-1 rounded-full bg-fit-obsidian text-fit-muted text-xs font-semibold">Alta Queima Calórica</span>
-            </div>
-            <h3 class="font-display text-2xl font-extrabold text-fit-ivory mb-2.5">Emagrecimento &amp; Estética</h3>
-            <p class="text-sm text-fit-muted leading-relaxed mb-5">
-              Combinação estratégica de treino metabólico e força para acelerar o metabolismo, reduzir percentual de gordura e conquistar tonicidade muscular sustentável.
+            <span class="inline-block px-3 py-1 rounded-full bg-mn-teal/15 text-mn-tealBright text-[11px] font-bold uppercase tracking-wider mb-5">
+              Composição Corporal
+            </span>
+            <h3 class="font-display text-xl font-extrabold text-mn-ivory mb-2.5">Emagrecimento &amp; Tonificação</h3>
+            <p class="text-sm text-mn-muted leading-relaxed mb-6">
+              Protocolos metabólicos combinados com treino de força para redução de percentual de gordura com firmeza muscular.
             </p>
-            <ul class="space-y-1.5 text-xs text-fit-ivory/85 border-t border-fit-border pt-4 mb-6">
-              <li>✓ Acompanhamento periódico de evolução corporal</li>
-              <li>✓ Sem treinos genéricos ou dietas extremas</li>
-            </ul>
           </div>
-          <button type="button" data-program="Emagrecimento & Definição"
-                  class="choose-program-btn w-full py-3.5 px-5 rounded-full bg-fit-obsidian border border-fit-border hover:border-fit-turq text-fit-ivory hover:text-fit-turqBright font-display font-bold text-sm transition-colors">
-            Agendar Plano de Emagrecimento
+          <button type="button" data-program="Emagrecimento & Tonificação"
+                  class="select-program-btn w-full py-3 px-4 rounded-full bg-mn-obsidian border border-mn-border hover:border-mn-teal text-mn-tealBright font-display font-bold text-xs uppercase tracking-wider transition-colors">
+            Selecionar Programa →
           </button>
         </article>
 
-        <!-- Programa 4: Hipertrofia & Força -->
-        <article class="studio-card rounded-3xl p-7 flex flex-col justify-between reveal">
+        <!-- Programa 4: Saúde & Longevidade -->
+        <article class="luxury-card rounded-3xl p-7 flex flex-col justify-between reveal">
           <div>
-            <div class="flex items-center justify-between mb-5">
-              <span class="w-12 h-12 rounded-2xl bg-fit-gold/15 border border-fit-gold/30 text-fit-goldBright flex items-center justify-center">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" />
-                </svg>
-              </span>
-              <span class="px-3 py-1 rounded-full bg-fit-obsidian text-fit-muted text-xs font-semibold">Performance</span>
-            </div>
-            <h3 class="font-display text-2xl font-extrabold text-fit-ivory mb-2.5">Hipertrofia &amp; Ganho de Força</h3>
-            <p class="text-sm text-fit-muted leading-relaxed mb-5">
-              Periodização inteligente com controle de volume, cadência e amplitude máxima de movimento para ganho de massa magra com simetria e segurança articular.
+            <span class="inline-block px-3 py-1 rounded-full bg-mn-teal/15 text-mn-tealBright text-[11px] font-bold uppercase tracking-wider mb-5">
+              Qualidade de Vida
+            </span>
+            <h3 class="font-display text-xl font-extrabold text-mn-ivory mb-2.5">Saúde &amp; Longevidade</h3>
+            <p class="text-sm text-mn-muted leading-relaxed mb-6">
+              Atendimento acolhedor para adultos e idosos focado em equilíbrio, mobilidade, prevenção de quedas e autonomia física.
             </p>
-            <ul class="space-y-1.5 text-xs text-fit-ivory/85 border-t border-fit-border pt-4 mb-6">
-              <li>✓ Correção técnica em tempo real a cada repetição</li>
-              <li>✓ Superação de platôs de treino</li>
-            </ul>
           </div>
-          <button type="button" data-program="Hipertrofia & Ganho de Força"
-                  class="choose-program-btn w-full py-3.5 px-5 rounded-full bg-fit-obsidian border border-fit-border hover:border-fit-turq text-fit-ivory hover:text-fit-turqBright font-display font-bold text-sm transition-colors">
-            Agendar Treino de Hipertrofia
-          </button>
-        </article>
-
-        <!-- Programa 5: Saúde 50+ & Longevidade -->
-        <article class="studio-card rounded-3xl p-7 flex flex-col justify-between reveal">
-          <div>
-            <div class="flex items-center justify-between mb-5">
-              <span class="w-12 h-12 rounded-2xl bg-fit-turq/15 border border-fit-turq/30 text-fit-turqBright flex items-center justify-center">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
-                </svg>
-              </span>
-              <span class="px-3 py-1 rounded-full bg-fit-obsidian text-fit-muted text-xs font-semibold">Qualidade de Vida</span>
-            </div>
-            <h3 class="font-display text-2xl font-extrabold text-fit-ivory mb-2.5">Saúde 50+ &amp; Longevidade</h3>
-            <p class="text-sm text-fit-muted leading-relaxed mb-5">
-              Treinamento voltado para autonomia funcional, preservação de massa óssea e muscular, equilíbrio e disposição para aproveitar cada fase da vida com independência.
-            </p>
-            <ul class="space-y-1.5 text-xs text-fit-ivory/85 border-t border-fit-border pt-4 mb-6">
-              <li>✓ Ritmo acolhedor, respeitoso e 100% acompanhado</li>
-              <li>✓ Foco em vitalidade, força e prevenção de quedas</li>
-            </ul>
-          </div>
-          <button type="button" data-program="Saúde 50+ & Longevidade"
-                  class="choose-program-btn w-full py-3.5 px-5 rounded-full bg-fit-obsidian border border-fit-border hover:border-fit-turq text-fit-ivory hover:text-fit-turqBright font-display font-bold text-sm transition-colors">
-            Agendar Treino Longevidade
-          </button>
-        </article>
-
-        <!-- Programa 6: Assessoria Online -->
-        <article class="studio-card rounded-3xl p-7 flex flex-col justify-between reveal">
-          <div>
-            <div class="flex items-center justify-between mb-5">
-              <span class="w-12 h-12 rounded-2xl bg-fit-gold/15 border border-fit-gold/30 text-fit-goldBright flex items-center justify-center">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75a2.25 2.25 0 00-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3" />
-                </svg>
-              </span>
-              <span class="px-3 py-1 rounded-full bg-fit-gold/15 text-fit-goldBright text-xs font-bold">Brasil &amp; Exterior</span>
-            </div>
-            <h3 class="font-display text-2xl font-extrabold text-fit-ivory mb-2.5">Assessoria Online</h3>
-            <p class="text-sm text-fit-muted leading-relaxed mb-5">
-              Planilha de treinos individualizada com vídeos demonstrativos, ajustes mensais e suporte direto via WhatsApp para você treinar na sua academia ou condomínio.
-            </p>
-            <ul class="space-y-1.5 text-xs text-fit-ivory/85 border-t border-fit-border pt-4 mb-6">
-              <li>✓ Treinos adaptados aos aparelhos que você tem acesso</li>
-              <li>✓ Feedback constante e revisão de execução</li>
-            </ul>
-          </div>
-          <button type="button" data-program="Assessoria Online Personalizada"
-                  class="choose-program-btn w-full py-3.5 px-5 rounded-full bg-fit-obsidian border border-fit-border hover:border-fit-turq text-fit-ivory hover:text-fit-turqBright font-display font-bold text-sm transition-colors">
-            Contratar Assessoria Online
+          <button type="button" data-program="Saúde & Longevidade"
+                  class="select-program-btn w-full py-3 px-4 rounded-full bg-mn-obsidian border border-mn-border hover:border-mn-teal text-mn-tealBright font-display font-bold text-xs uppercase tracking-wider transition-colors">
+            Selecionar Programa →
           </button>
         </article>
 
@@ -477,236 +433,167 @@
     </div>
   </section>
 
-  <!-- ==================== 4. METODOLOGIA & DESTAQUE NA MÍDIA ==================== -->
-  <section id="metodologia" class="py-20 sm:py-28">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <!-- ==================== 5. AUTORIDADE NA MÍDIA & AVALIAÇÕES (164 NO GOOGLE) ==================== -->
+  <section id="autoridade" class="py-20 sm:py-28 bg-mn-dark/90 border-y border-mn-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
       
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        
-        <div class="lg:col-span-6 space-y-6 reveal">
-          <div>
-            <span class="text-xs font-bold uppercase tracking-[0.24em] text-fit-goldBright">Autoridade &amp; Ciência</span>
-            <h2 class="font-display text-3xl sm:text-5xl font-black text-fit-ivory mt-2 leading-tight">
-              Por que treinar com acompanhamento <span class="text-fit-turqBright">especializado?</span>
+      <!-- Destaque Entrevista Rede Amazônica -->
+      <div class="luxury-card rounded-3xl p-7 sm:p-11 border-mn-teal/35 reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 space-y-4">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-mn-teal/15 border border-mn-teal/30 text-mn-tealBright text-xs font-bold uppercase tracking-wider">
+              <span>Destaque na Imprensa</span>
+              <span>•</span>
+              <span>Rede Amazônica</span>
+            </div>
+            <h2 class="font-display text-2xl sm:text-4xl font-black text-mn-ivory leading-tight">
+              Referência em Treinamento Funcional e Reabilitação em Rondônia.
             </h2>
-          </div>
-
-          <p class="text-base text-fit-muted leading-relaxed">
-            Treinar sem orientação muitas vezes gera frustração, estagnação ou dores articulares. Com ampla experiência em <strong class="text-fit-ivory">Treinamento Funcional e Reabilitação</strong> — inclusive com participação destacada na <strong class="text-fit-goldBright">Rede Amazônica (Globo RO)</strong> —, Márcia Nobre conduz cada etapa do seu processo com segurança e motivação.
-          </p>
-
-          <div class="space-y-4 pt-2">
-            <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-full bg-fit-turq text-fit-obsidian font-display font-extrabold flex items-center justify-center flex-shrink-0">1</div>
-              <div>
-                <h3 class="font-display font-bold text-base text-fit-ivory">Anamnese &amp; Avaliação Funcional</h3>
-                <p class="text-xs sm:text-sm text-fit-muted mt-0.5">Identificamos encurtamentos, assimetrias e objetivos antes de iniciar.</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-full bg-fit-turq text-fit-obsidian font-display font-extrabold flex items-center justify-center flex-shrink-0">2</div>
-              <div>
-                <h3 class="font-display font-bold text-base text-fit-ivory">Prescrição 100% Individualizada</h3>
-                <p class="text-xs sm:text-sm text-fit-muted mt-0.5">Treinos ajustados à sua rotina, energia do dia e metas reais.</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-full bg-fit-gold text-fit-obsidian font-display font-extrabold flex items-center justify-center flex-shrink-0">3</div>
-              <div>
-                <h3 class="font-display font-bold text-base text-fit-ivory">Evolução Constante e Segura</h3>
-                <p class="text-xs sm:text-sm text-fit-muted mt-0.5">Acompanhamento próximo para garantir constância e resultados duradouros.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card de Reconhecimento & Links Oficiais -->
-        <div class="lg:col-span-6 reveal">
-          <div class="studio-card rounded-3xl p-7 sm:p-10 border-fit-turq/35 shadow-studio space-y-6">
-            <div class="flex items-center gap-4">
-              <div class="w-14 h-14 rounded-2xl bg-fit-gold/15 border border-fit-gold/35 text-fit-goldBright flex items-center justify-center flex-shrink-0">
-                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 01-.982-3.172M9.497 14.25a7.454 7.454 0 00.981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 007.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 002.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 012.916.52 6.003 6.003 0 01-5.395 4.972m0 0a6.726 6.726 0 01-2.749 1.35m0 0a6.772 6.772 0 01-3.044 0" />
-                </svg>
-              </div>
-              <div>
-                <span class="text-xs font-bold uppercase tracking-widest text-fit-goldBright">Reconhecimento em Rondônia</span>
-                <h3 class="font-display text-2xl font-extrabold text-fit-ivory">Destaque na Rede Amazônica &amp; Google</h3>
-              </div>
-            </div>
-
-            <p class="text-sm text-fit-muted leading-relaxed">
-              Com <strong class="text-fit-ivory">164 avaliações 5 estrelas no Google</strong>, Márcia Nobre consolidou-se como um dos principais nomes em treinamento personalizado e reabilitação física em Porto Velho.
+            <p class="text-sm sm:text-base text-mn-muted leading-relaxed">
+              Reconhecida pela abordagem humana e técnica, a Márcia Nobre compartilhou na <strong class="text-mn-ivory">Rede Amazônica</strong> orientações práticas sobre saúde, prevenção de lesões e os benefícios do treinamento personalizado para a qualidade de vida.
             </p>
-
-            <div class="grid grid-cols-2 gap-4">
-              <div class="p-4 rounded-2xl bg-fit-obsidian/85 border border-fit-border text-center">
-                <p class="font-display text-3xl font-black text-fit-goldBright">5.0 ★</p>
-                <p class="text-xs text-fit-muted mt-1">Nota Máxima no Google</p>
-              </div>
-              <div class="p-4 rounded-2xl bg-fit-obsidian/85 border border-fit-border text-center">
-                <p class="font-display text-3xl font-black text-fit-turqBright">164+</p>
-                <p class="text-xs text-fit-muted mt-1">Alunos &amp; Avaliações Reais</p>
-              </div>
-            </div>
-
-            <div class="pt-2 flex flex-col sm:flex-row gap-3">
-              <a href="https://linktr.ee/MarciaNobre" target="_blank" rel="noopener noreferrer"
-                 class="btn-turq flex-1 py-3.5 px-5 rounded-full font-display font-bold text-xs sm:text-sm text-center">
-                Acessar Portal &amp; Entrevista (Linktree)
-              </a>
-              <a href="https://www.instagram.com/p/CGS2WFbjLnQ/" target="_blank" rel="noopener noreferrer"
-                 class="py-3.5 px-5 rounded-full bg-fit-obsidian border border-fit-border hover:border-fit-turq text-fit-ivory font-display font-bold text-xs sm:text-sm text-center transition-colors">
-                Ver Instagram Oficial
-              </a>
-            </div>
+          </div>
+          <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
+            <a href="https://linktr.ee/MarciaNobre" target="_blank" rel="noopener noreferrer"
+               class="btn-teal py-4 px-6 rounded-full font-display font-extrabold text-xs sm:text-sm text-center shadow-teal-glow">
+              Assistir Entrevista &amp; Links Oficiais ↗
+            </a>
+            <a href="https://www.instagram.com/marcianobrepersonal/" target="_blank" rel="noopener noreferrer"
+               class="py-3.5 px-6 rounded-full bg-mn-obsidian border border-mn-border hover:border-mn-teal text-mn-ivory font-display font-bold text-xs sm:text-sm text-center transition-colors">
+              Seguir @marcianobrepersonal
+            </a>
           </div>
         </div>
-
       </div>
+
+      <!-- Depoimentos dos Alunos (5.0 ★ • 164 avaliações) -->
+      <div id="avaliacoes" class="reveal">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-mn-gold">Reputação Máxima em Porto Velho</span>
+            <h3 class="font-display text-3xl sm:text-4xl font-black text-mn-ivory mt-2">
+              Nota <span class="text-mn-gold">5.0 ★</span> com 164 avaliações
+            </h3>
+          </div>
+          <a href="https://www.google.com/maps/place/M%C3%A1rcia+Nobre+Personal+Trainer/@-8.7488131,-63.8760128,17z/data=!3m1!4b1!4m6!3m5!1s0x9232435dd309dcf9:0xb13e9bb6c6b56eca!8m2!3d-8.7488131!4d-63.8760128!16s%2Fg%2F11pty8vxvd"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-mn-card border border-mn-border hover:border-mn-teal text-mn-ivory text-xs sm:text-sm font-display font-bold transition-all">
+            <span>Ler todas as 164 avaliações no Google</span>
+            <span class="text-mn-tealBright">↗</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="text-mn-gold text-sm mb-3">★★★★★</div>
+              <p class="text-sm text-mn-muted leading-relaxed mb-4">
+                "Profissional incrível, atenciosa e extremamente dedicada! Adapta cada exercício respeitando nossas limitações e nos motiva a superar nossos limites com segurança."
+              </p>
+            </div>
+            <p class="text-xs font-bold text-mn-ivory border-t border-mn-border pt-3">Aluno(a) Verificado(a) • Google Maps</p>
+          </div>
+
+          <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="text-mn-gold text-sm mb-3">★★★★★</div>
+              <p class="text-sm text-mn-muted leading-relaxed mb-4">
+                "Comecei o treinamento com dores na lombar e no joelho. Com o trabalho de reabilitação e fortalecimento da Márcia, hoje treino sem dor e com muito mais disposição!"
+              </p>
+            </div>
+            <p class="text-xs font-bold text-mn-ivory border-t border-mn-border pt-3">Aluno(a) Verificado(a) • Google Maps</p>
+          </div>
+
+          <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="text-mn-gold text-sm mb-3">★★★★★</div>
+              <p class="text-sm text-mn-muted leading-relaxed mb-4">
+                "Excelente personal trainer em Porto Velho! Treinos dinâmicos, nada monótonos, pontualidade impecável e resultados visíveis na saúde e no corpo."
+              </p>
+            </div>
+            <p class="text-xs font-bold text-mn-ivory border-t border-mn-border pt-3">Aluno(a) Verificado(a) • Google Maps</p>
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 
-  <!-- ==================== 5. PROVA SOCIAL (164 AVALIAÇÕES GOOGLE 5.0) ==================== -->
-  <section id="avaliacoes" class="py-20 sm:py-24 bg-fit-night/80 border-y border-fit-border">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 reveal">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-[0.22em] text-fit-turqBright">Depoimentos Reais</span>
-          <h2 class="font-display text-3xl sm:text-4xl font-black text-fit-ivory mt-2">
-            Nota <span class="text-fit-goldBright">5.0 ★</span> com 164 avaliações no Google
-          </h2>
-        </div>
-
-        <a href="https://www.google.com/maps/place/M%C3%A1rcia+Nobre+Personal+Trainer/@-8.737314,-63.8810311,14z/data=!4m6!3m5!1s0x9232435dd309dcf9:0xb13e9bb6c6b56eca!8m2!3d-8.7488131!4d-63.8760128!16s%2Fg%2F11pty8vxvd"
-           target="_blank" rel="noopener noreferrer"
-           class="inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-fit-obsidian border border-fit-border hover:border-fit-gold text-fit-ivory text-xs sm:text-sm font-display font-bold transition-all">
-          <span>Ler todas as 164 avaliações no Google</span>
-          <svg class="w-4 h-4 text-fit-goldBright" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-          </svg>
-        </a>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        
-        <div class="studio-card rounded-3xl p-7 reveal">
-          <div class="text-fit-goldBright text-base mb-3">★★★★★</div>
-          <p class="text-sm text-fit-muted leading-relaxed mb-4">
-            "Excelente profissional! Muito atenciosa, dedicada e competente. Comecei com dores lombares e hoje treino sem dor e com muito mais disposição."
-          </p>
-          <p class="text-xs font-bold text-fit-ivory">Aluno Verificado • Google Meu Negócio</p>
-        </div>
-
-        <div class="studio-card rounded-3xl p-7 reveal">
-          <div class="text-fit-goldBright text-base mb-3">★★★★★</div>
-          <p class="text-sm text-fit-muted leading-relaxed mb-4">
-            "A melhor personal trainer de Porto Velho! Treinos dinâmicos, sempre acompanhando a postura e motivando a gente a não desistir."
-          </p>
-          <p class="text-xs font-bold text-fit-ivory">Aluna Verificada • Google Meu Negócio</p>
-        </div>
-
-        <div class="studio-card rounded-3xl p-7 reveal">
-          <div class="text-fit-goldBright text-base mb-3">★★★★★</div>
-          <p class="text-sm text-fit-muted leading-relaxed mb-4">
-            "Profissionalismo impecável! Fiz reabilitação pós-lesão no joelho e ganhei força e confiança novamente. Recomendo de olhos fechados."
-          </p>
-          <p class="text-xs font-bold text-fit-ivory">Aluno Verificado • Google Meu Negócio</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== 6. AGENDADOR INTERATIVO DE AVALIAÇÃO FÍSICA ==================== -->
+  <!-- ==================== 6. AGENDAMENTO INTERATIVO DE AVALIAÇÃO ==================== -->
   <section id="agendamento" class="py-20 sm:py-28">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="studio-card rounded-3xl p-7 sm:p-12 border-fit-turq/40 shadow-studio reveal">
+      <div class="luxury-card rounded-3xl p-7 sm:p-12 border-mn-teal/45 shadow-premium reveal">
         
         <div class="text-center max-w-xl mx-auto mb-9">
-          <span class="text-xs font-bold uppercase tracking-[0.24em] text-fit-turqBright">Comece Hoje</span>
-          <h2 class="font-display text-3xl sm:text-4xl font-black text-fit-ivory mt-2">
-            Agende sua Avaliação Física
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-mn-tealBright">Primeiro Passo</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-black text-mn-ivory mt-2">
+            Agende Sua Avaliação Física
           </h2>
-          <p class="text-sm text-fit-muted mt-2">
-            Personalize seu objetivo abaixo para enviar sua solicitação diretamente no WhatsApp da <strong class="text-fit-ivory">Márcia Nobre Treinamento Personalizado</strong> <span class="text-fit-goldBright font-semibold">(69) 99326-7786</span>.
+          <p class="text-sm text-mn-muted mt-2">
+            Preencha seus objetivos abaixo para enviar sua solicitação diretamente para o WhatsApp <strong class="text-mn-tealBright">(69) 99326-7786</strong>.
           </p>
         </div>
 
         <!-- Feedback Inline (sem alert) -->
-        <div id="booking-feedback" class="hidden mb-6 p-4 rounded-2xl bg-fit-turq/15 border border-fit-turq text-sm text-fit-ivory text-center"></div>
+        <div id="booking-feedback" class="hidden mb-6 p-4 rounded-2xl bg-mn-teal/15 border border-mn-teal text-sm text-mn-ivory text-center"></div>
 
-        <form id="personal-booking-form" class="space-y-6">
+        <form id="marcia-booking-form" class="space-y-6">
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
             
-            <!-- Nome -->
+            <!-- Seu Nome -->
             <div>
-              <label for="student-name" class="block text-xs font-bold uppercase tracking-wider text-fit-ivory mb-2">
-                Seu Nome Completo
+              <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-mn-ivory mb-2">
+                Seu Nome
               </label>
-              <input type="text" id="student-name" required placeholder="Ex.: Camila Oliveira"
-                     class="w-full px-4 py-3.5 rounded-xl bg-fit-obsidian border border-fit-border text-fit-ivory placeholder:text-fit-muted/50 focus:outline-none focus:border-fit-turq text-sm" />
+              <input type="text" id="client-name" required placeholder="Ex.: Camila Ferreira"
+                     class="w-full px-4 py-3.5 rounded-xl bg-mn-obsidian border border-mn-border text-mn-ivory placeholder:text-mn-muted/50 focus:outline-none focus:border-mn-teal text-sm" />
             </div>
 
-            <!-- Programa / Objetivo -->
+            <!-- Programa de Interesse -->
             <div>
-              <label for="program-select" class="block text-xs font-bold uppercase tracking-wider text-fit-ivory mb-2">
-                Objetivo Principal
+              <label for="client-program" class="block text-xs font-bold uppercase tracking-wider text-mn-ivory mb-2">
+                Programa de Interesse
               </label>
-              <select id="program-select"
-                      class="w-full px-4 py-3.5 rounded-xl bg-fit-obsidian border border-fit-border text-fit-ivory font-medium focus:outline-none focus:border-fit-turq text-sm">
+              <select id="client-program"
+                      class="w-full px-4 py-3.5 rounded-xl bg-mn-obsidian border border-mn-border text-mn-ivory font-medium focus:outline-none focus:border-mn-teal text-sm">
                 <option value="Treinamento Funcional">Treinamento Funcional</option>
                 <option value="Reabilitação & Prevenção de Lesões">Reabilitação &amp; Prevenção de Lesões</option>
-                <option value="Emagrecimento & Definição">Emagrecimento &amp; Definição</option>
-                <option value="Hipertrofia & Ganho de Força">Hipertrofia &amp; Ganho de Força</option>
-                <option value="Saúde 50+ & Longevidade">Saúde 50+ &amp; Longevidade</option>
-                <option value="Assessoria Online Personalizada">Assessoria Online Personalizada</option>
+                <option value="Emagrecimento & Tonificação">Emagrecimento &amp; Tonificação</option>
+                <option value="Saúde & Longevidade">Saúde &amp; Longevidade</option>
               </select>
             </div>
 
-            <!-- Modalidade -->
+            <!-- Turno Preferido -->
             <div>
-              <label for="modality-select" class="block text-xs font-bold uppercase tracking-wider text-fit-ivory mb-2">
-                Modalidade
+              <label for="client-shift" class="block text-xs font-bold uppercase tracking-wider text-mn-ivory mb-2">
+                Turno de Preferência
               </label>
-              <select id="modality-select"
-                      class="w-full px-4 py-3.5 rounded-xl bg-fit-obsidian border border-fit-border text-fit-ivory font-medium focus:outline-none focus:border-fit-turq text-sm">
-                <option value="Atendimento Presencial (Porto Velho - RO)">Atendimento Presencial (Porto Velho - RO)</option>
-                <option value="Assessoria Online (Planilha + Suporte)">Assessoria Online (Planilha + Suporte)</option>
+              <select id="client-shift"
+                      class="w-full px-4 py-3.5 rounded-xl bg-mn-obsidian border border-mn-border text-mn-ivory font-medium focus:outline-none focus:border-mn-teal text-sm">
+                <option value="Manhã (06h às 12h)">Manhã (06h às 12h)</option>
+                <option value="Tarde (14h às 17h)">Tarde (14h às 17h)</option>
+                <option value="Noite (17h às 19h)">Noite (17h às 19h)</option>
+                <option value="Sábado (07h às 12h)">Sábado (07h às 12h)</option>
               </select>
             </div>
 
-            <!-- Horário Preferido -->
+            <!-- Histórico / Dores -->
             <div>
-              <label for="preferred-time" class="block text-xs font-bold uppercase tracking-wider text-fit-ivory mb-2">
-                Turno / Horário Desejado
+              <label for="client-notes" class="block text-xs font-bold uppercase tracking-wider text-mn-ivory mb-2">
+                Possui alguma dor ou lesão?
               </label>
-              <select id="preferred-time"
-                      class="w-full px-4 py-3.5 rounded-xl bg-fit-obsidian border border-fit-border text-fit-ivory font-medium focus:outline-none focus:border-fit-turq text-sm">
-                <option value="Manhã (06:00 às 12:00)">Manhã (06:00 às 12:00)</option>
-                <option value="Tarde / Início da Noite (14:00 às 19:00)">Tarde / Início da Noite (14:00 às 19:00)</option>
-                <option value="Sábado pela Manhã (07:00 às 12:00)">Sábado pela Manhã (07:00 às 12:00)</option>
-              </select>
+              <input type="text" id="client-notes" placeholder="Ex.: Nenhuma / Dor no joelho / Lombar..."
+                     class="w-full px-4 py-3.5 rounded-xl bg-mn-obsidian border border-mn-border text-mn-ivory placeholder:text-mn-muted/50 focus:outline-none focus:border-mn-teal text-sm" />
             </div>
 
-          </div>
-
-          <!-- Observações de Saúde / Lesões -->
-          <div>
-            <label for="health-notes" class="block text-xs font-bold uppercase tracking-wider text-fit-ivory mb-2">
-              Possui alguma dor, lesão ou restrição médica? (Opcional)
-            </label>
-            <textarea id="health-notes" rows="2" placeholder="Ex.: Hérnia de disco, condromalácia no joelho, sedentarismo ou nenhuma restrição..."
-                      class="w-full px-4 py-3 rounded-xl bg-fit-obsidian border border-fit-border text-fit-ivory placeholder:text-fit-muted/50 focus:outline-none focus:border-fit-turq text-sm"></textarea>
           </div>
 
           <button type="submit"
-                  class="btn-turq w-full py-4 px-6 rounded-full font-display font-bold text-base shadow-turq-glow flex items-center justify-center gap-3">
+                  class="btn-teal w-full py-4 px-6 rounded-full font-display font-extrabold text-base shadow-teal-glow flex items-center justify-center gap-3">
             <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
               <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
             </svg>
-            <span>Enviar Solicitação pelo WhatsApp</span>
+            <span>Agendar Avaliação no WhatsApp</span>
           </button>
         </form>
 
@@ -714,87 +601,87 @@
     </div>
   </section>
 
-  <!-- ==================== 7. LOCALIZAÇÃO & HORÁRIOS (AV. RIO MADEIRA - PVH) ==================== -->
-  <section id="localizacao" class="py-20 sm:py-28 bg-fit-night/80 border-t border-fit-border">
+  <!-- ==================== 7. LOCALIZAÇÃO & HORÁRIOS OFICIAIS DO GMN ==================== -->
+  <section id="localizacao" class="py-20 sm:py-28 bg-mn-dark/90 border-t border-mn-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <div class="mb-12 reveal">
-        <span class="text-xs font-bold uppercase tracking-[0.24em] text-fit-turqBright">Onde Treinar</span>
-        <h2 class="font-display text-3xl sm:text-5xl font-black text-fit-ivory mt-2">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-mn-tealBright">Onde Treinamos</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-black text-mn-ivory mt-2">
           Localização &amp; Horários
         </h2>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
         
-        <!-- Card de Informações Oficiais do GMN -->
-        <div class="lg:col-span-5 studio-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between reveal">
+        <!-- Card de Dados Oficiais do GMN -->
+        <div class="lg:col-span-5 luxury-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between reveal">
           <div class="space-y-6">
             
             <!-- Endereço Oficial -->
             <div class="flex items-start gap-4">
-              <div class="w-11 h-11 rounded-xl bg-fit-turq/15 border border-fit-turq/30 text-fit-turqBright flex items-center justify-center flex-shrink-0">
+              <div class="w-11 h-11 rounded-xl bg-mn-teal/15 border border-mn-teal/30 text-mn-tealBright flex items-center justify-center flex-shrink-0">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
                   <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
                 </svg>
               </div>
               <div>
-                <h3 class="font-display text-base font-bold text-fit-ivory">Endereço</h3>
-                <p class="text-sm text-fit-muted mt-1 leading-relaxed">
+                <h3 class="font-display text-base font-bold text-mn-ivory">Endereço</h3>
+                <p class="text-sm text-mn-muted mt-1 leading-relaxed">
                   Av. Rio Madeira, 3288<br />
-                  Flodoaldo Pontes Pinto, Porto Velho - RO<br />
-                  CEP 76820-408
+                  Flodoaldo Pontes Pinto / Agenor de Carvalho<br />
+                  Porto Velho - RO, CEP 76820-408
                 </p>
                 <button type="button" id="copy-address-btn"
-                        class="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-fit-turqBright hover:underline">
+                        class="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-mn-tealBright hover:underline">
                   <span id="copy-address-label">Copiar endereço completo</span>
                 </button>
               </div>
             </div>
 
             <!-- Contato Direto -->
-            <div class="flex items-start gap-4 border-t border-fit-border pt-6">
-              <div class="w-11 h-11 rounded-xl bg-fit-gold/15 border border-fit-gold/30 text-fit-goldBright flex items-center justify-center flex-shrink-0">
+            <div class="flex items-start gap-4 border-t border-mn-border pt-6">
+              <div class="w-11 h-11 rounded-xl bg-mn-teal/15 border border-mn-teal/30 text-mn-tealBright flex items-center justify-center flex-shrink-0">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
                 </svg>
               </div>
               <div class="space-y-1">
-                <h3 class="font-display text-base font-bold text-fit-ivory">Contato &amp; Links</h3>
-                <p class="text-sm text-fit-muted">
-                  WhatsApp: <a href="https://wa.me/5569993267786" target="_blank" rel="noopener noreferrer" class="text-fit-turqBright font-bold hover:underline">(69) 99326-7786</a>
+                <h3 class="font-display text-base font-bold text-mn-ivory">Contato &amp; Redes</h3>
+                <p class="text-sm text-mn-muted">
+                  WhatsApp: <a href="https://wa.me/5569993267786" target="_blank" rel="noopener noreferrer" class="text-mn-tealBright font-bold hover:underline">(69) 99326-7786</a>
                 </p>
-                <p class="text-sm text-fit-muted">
-                  Portal: <a href="https://linktr.ee/MarciaNobre" target="_blank" rel="noopener noreferrer" class="text-fit-ivory hover:text-fit-goldBright transition-colors">linktr.ee/MarciaNobre</a>
+                <p class="text-sm text-mn-muted">
+                  Links Oficiais: <a href="https://linktr.ee/MarciaNobre" target="_blank" rel="noopener noreferrer" class="text-mn-ivory hover:text-mn-tealBright transition-colors">linktr.ee/MarciaNobre</a>
                 </p>
-                <p class="text-sm text-fit-muted">
-                  Reputação: <span class="text-fit-goldBright font-bold">5.0 ★ (164 avaliações)</span>
+                <p class="text-sm text-mn-muted">
+                  Avaliação Google: <span class="text-mn-gold font-bold">5.0 ★ (164 avaliações)</span>
                 </p>
               </div>
             </div>
 
-            <!-- Horário Oficial de Atendimento -->
-            <div class="flex items-start gap-4 border-t border-fit-border pt-6">
-              <div class="w-11 h-11 rounded-xl bg-fit-turq/15 border border-fit-turq/30 text-fit-turqBright flex items-center justify-center flex-shrink-0">
+            <!-- Horários Oficiais do GMN -->
+            <div class="flex items-start gap-4 border-t border-mn-border pt-6">
+              <div class="w-11 h-11 rounded-xl bg-mn-teal/15 border border-mn-teal/30 text-mn-tealBright flex items-center justify-center flex-shrink-0">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
               </div>
               <div class="w-full">
-                <h3 class="font-display text-base font-bold text-fit-ivory mb-2">Horário de Atendimento</h3>
-                <ul class="space-y-1 text-sm text-fit-muted">
+                <h3 class="font-display text-base font-bold text-mn-ivory mb-2">Horário de Atendimento</h3>
+                <ul class="space-y-1 text-sm text-mn-muted">
                   <li class="flex justify-between">
                     <span>Segunda a Sexta</span>
-                    <span class="font-bold text-fit-ivory">06:00 às 19:00</span>
+                    <span class="font-bold text-mn-ivory">06:00 às 19:00</span>
                   </li>
                   <li class="flex justify-between">
                     <span>Sábado</span>
-                    <span class="font-bold text-fit-ivory">07:00 às 12:00</span>
+                    <span class="font-bold text-mn-ivory">07:00 às 12:00</span>
                   </li>
                   <li class="flex justify-between">
                     <span>Domingo</span>
-                    <span class="text-fit-muted/60">Fechado</span>
+                    <span class="text-mn-muted/60">Fechado</span>
                   </li>
                 </ul>
               </div>
@@ -802,23 +689,23 @@
 
           </div>
 
-          <!-- Botões Maps & Linktree -->
+          <!-- Botões Google Maps & Linktree -->
           <div class="mt-8 pt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <a href="https://www.google.com/maps/place/M%C3%A1rcia+Nobre+Personal+Trainer/@-8.737314,-63.8810311,14z/data=!4m6!3m5!1s0x9232435dd309dcf9:0xb13e9bb6c6b56eca!8m2!3d-8.7488131!4d-63.8760128!16s%2Fg%2F11pty8vxvd"
+            <a href="https://www.google.com/maps/place/M%C3%A1rcia+Nobre+Personal+Trainer/@-8.7488131,-63.8760128,17z/data=!3m1!4b1!4m6!3m5!1s0x9232435dd309dcf9:0xb13e9bb6c6b56eca!8m2!3d-8.7488131!4d-63.8760128!16s%2Fg%2F11pty8vxvd"
                target="_blank" rel="noopener noreferrer"
-               class="btn-turq py-3.5 px-4 rounded-full font-display font-bold text-xs sm:text-sm inline-flex items-center justify-center gap-2">
-              <span>Traçar Rota no Google Maps</span>
+               class="btn-teal py-3.5 px-4 rounded-full font-display font-extrabold text-xs sm:text-sm inline-flex items-center justify-center gap-2">
+              <span>Abrir no Google Maps</span>
             </a>
             <a href="https://linktr.ee/MarciaNobre"
                target="_blank" rel="noopener noreferrer"
-               class="py-3.5 px-4 rounded-full bg-fit-obsidian border border-fit-border hover:border-fit-gold text-fit-goldBright font-display font-bold text-xs sm:text-sm inline-flex items-center justify-center gap-2 transition-all">
-              <span>Links &amp; Entrevista</span>
+               class="py-3.5 px-4 rounded-full bg-mn-obsidian border border-mn-border hover:border-mn-teal text-mn-tealBright font-display font-bold text-xs sm:text-sm inline-flex items-center justify-center gap-2 transition-all">
+              <span>Links &amp; Entrevista TV</span>
             </a>
           </div>
         </div>
 
         <!-- Mapa Oficial Incorporado (-8.7488131, -63.8760128) -->
-        <div class="lg:col-span-7 min-h-[380px] sm:min-h-[450px] rounded-3xl overflow-hidden border border-fit-border bg-fit-card shadow-studio reveal">
+        <div class="lg:col-span-7 min-h-[380px] sm:min-h-[450px] rounded-3xl overflow-hidden border border-mn-border bg-mn-card shadow-premium reveal">
           <iframe
             title="Mapa de localização - Márcia Nobre Personal Trainer em Porto Velho - RO"
             src="https://maps.google.com/maps?q=-8.7488131,-63.8760128+(M%C3%A1rcia%20Nobre%20Personal%20Trainer)&t=&z=17&ie=UTF8&iwloc=B&output=embed"
@@ -832,59 +719,62 @@
     </div>
   </section>
 
-  <!-- ==================== 8. FOOTER COM A MARCA OFICIAL E CRÉDITOS CONECTCORP ==================== -->
-  <footer class="bg-fit-obsidian border-t border-fit-border">
+  <!-- ==================== 8. FOOTER PREMIUM COM MARCA OFICIAL E CRÉDITOS CONECTCORP ==================== -->
+  <footer class="bg-mn-obsidian border-t border-mn-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
       <div class="flex flex-col md:flex-row items-center justify-between gap-8">
         
-        <!-- Logo Oficial no Rodapé -->
-        <div>
-          <svg viewBox="0 0 385 96" class="h-14 w-auto" role="img" aria-label="Márcia Nobre Treinamento Personalizado">
-            <g transform="translate(8, 6)">
-              <path d="M 24 14 A 36 36 0 1 0 60 14" fill="none" stroke="#18BEB8" stroke-width="4.8" stroke-linecap="round" />
-              <polygon points="42,3 47,7 42,15 37,7" fill="#18BEB8" />
-              <path d="M 19 20 Q 42 29 65 20 Q 42 25 19 20 Z" fill="#A5EFEA" />
-              <path d="M 33 27 L 54 36 L 41 48 Q 51 62 35 80 Q 43 60 32 46 L 45 36 Z" fill="#18BEB8" />
-              <path d="M 30 28 L 49 36 L 37 47 Q 46 61 33 79 Q 40 60 29 46 L 41 36 Z" fill="#A5EFEA" />
-            </g>
-            <text x="104" y="48" font-family="'Montserrat', sans-serif" font-weight="700" font-size="31" fill="#18BEB8" letter-spacing="0.8">
-              MÁRCIA NOBRE
-            </text>
-            <text x="105" y="68" font-family="'Montserrat', sans-serif" font-weight="500" font-size="13.5" fill="#A5EFEA" letter-spacing="1.45">
-              TREINAMENTO PERSONALIZADO
-            </text>
-          </svg>
+        <!-- Marca Oficial no Rodapé (logo.png + SVG fiel) -->
+        <div class="flex items-center gap-3.5">
+          <img
+            src="logo.png"
+            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            alt="Márcia Nobre Treinamento Personalizado"
+            class="h-12 sm:h-14 w-auto object-contain"
+          />
+          <div class="hidden">
+            <svg viewBox="0 0 430 135" class="h-12 sm:h-13 w-auto" role="img" aria-label="Márcia Nobre Treinamento Personalizado">
+              <path d="M58 10 C63 10, 66 13, 63 19 L59 27 L55 19 C52 13, 55 10, 58 10 Z" fill="#0DB5B0" />
+              <path d="M32 32 C46 39, 72 39, 86 30 C72 35, 48 34, 34 29 C30 28, 29 31, 32 32 Z" fill="#9AECE8" />
+              <path d="M29 37 C11 54, 11 94, 38 112 C51 120, 62 110, 61 90 C60 103, 52 108, 41 102 C20 90, 19 56, 33 41 C35 38, 32 35, 29 37 Z" fill="#0DB5B0" />
+              <path d="M88 36 C108 53, 109 95, 81 114 C75 118, 69 120, 67 119 C82 109, 98 86, 94 59 C92 48, 87 41, 84 38 C82 36, 85 34, 88 36 Z" fill="#0DB5B0" />
+              <path d="M40 38 C53 41, 64 50, 69 62 C61 57, 52 54, 43 54 C63 63, 74 88, 56 116 C64 93, 57 69, 38 57 C36 55, 37 51, 41 51 L60 52 C54 46, 46 42, 39 40 Z" fill="#0DB5B0" />
+              <path d="M45 56 C61 65, 69 89, 55 115 C63 94, 57 71, 45 56 Z" fill="#9AECE8" />
+              <text x="122" y="76" font-family="'Montserrat', sans-serif" font-weight="800" font-size="33" fill="#0DB5B0" letter-spacing="0.5">MÁRCIA NOBRE</text>
+              <text x="155" y="100" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="13.5" fill="#18BEB8" letter-spacing="1.2">TREINAMENTO PERSONALIZADO</text>
+            </svg>
+          </div>
         </div>
 
         <!-- Links Rápidos -->
-        <div class="flex flex-wrap justify-center gap-6 text-xs sm:text-sm font-semibold text-fit-muted">
-          <a href="#inicio" class="hover:text-fit-turqBright transition-colors">Início</a>
-          <a href="#especialidades" class="hover:text-fit-turqBright transition-colors">Modalidades</a>
-          <a href="#metodologia" class="hover:text-fit-turqBright transition-colors">Metodologia</a>
-          <a href="#agendamento" class="hover:text-fit-turqBright transition-colors">Agendar Avaliação</a>
-          <a href="https://linktr.ee/MarciaNobre" target="_blank" rel="noopener noreferrer" class="text-fit-goldBright hover:underline">linktr.ee/MarciaNobre</a>
+        <div class="flex flex-wrap justify-center gap-6 text-xs sm:text-sm font-semibold text-mn-muted">
+          <a href="#metodologia" class="hover:text-mn-tealBright transition-colors">Metodologia</a>
+          <a href="#programas" class="hover:text-mn-tealBright transition-colors">Programas</a>
+          <a href="#autoridade" class="hover:text-mn-tealBright transition-colors">Autoridade</a>
+          <a href="#agendamento" class="hover:text-mn-tealBright transition-colors">Avaliação Física</a>
+          <a href="https://linktr.ee/MarciaNobre" target="_blank" rel="noopener noreferrer" class="text-mn-tealBright hover:underline">linktr.ee/MarciaNobre</a>
         </div>
 
         <!-- Dados Locais -->
-        <div class="text-center md:text-right text-xs text-fit-muted space-y-1">
-          <p class="text-fit-ivory font-semibold">Av. Rio Madeira, 3288 • Flodoaldo Pontes Pinto, Porto Velho - RO</p>
+        <div class="text-center md:text-right text-xs text-mn-muted space-y-1">
+          <p class="text-mn-ivory font-semibold">Av. Rio Madeira, 3288 • Porto Velho - RO</p>
           <p>WhatsApp: (69) 99326-7786 • Nota 5.0 ★ (164 avaliações)</p>
         </div>
 
       </div>
 
       <!-- Copyright & Créditos Obrigatórios -->
-      <div class="border-t border-fit-border mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-fit-muted">
+      <div class="border-t border-mn-border mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-mn-muted">
         <p>&copy; <span id="current-year">2026</span> Márcia Nobre Treinamento Personalizado. Todos os direitos reservados.</p>
-        <p class="font-semibold text-fit-ivory">Desenvolvido por <a href="https://www.conectcorp.com.br" target="_blank" rel="noopener noreferrer" class="text-fit-turqBright hover:underline">CONECTCORP</a> Desenvolvimento de Empresas.</p>
+        <p class="font-semibold text-mn-ivory">Desenvolvido por <a href="https://www.conectcorp.com.br" target="_blank" rel="noopener noreferrer" class="text-mn-tealBright hover:underline">CONECTCORP</a> Desenvolvimento de Empresas.</p>
       </div>
     </div>
   </footer>
 
   <!-- ==================== BOTÃO FLUTUANTE WHATSAPP ==================== -->
-  <a href="https://wa.me/5569993267786?text=Ol%C3%A1%2C%20M%C3%A1rcia%20Nobre!%20Vim%20pelo%20site%20e%20gostaria%20de%20informacoes%20sobre%20treino%20personalizado."
+  <a href="https://wa.me/5569993267786?text=Ol%C3%A1%2C%20M%C3%A1rcia%20Nobre!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o."
      target="_blank" rel="noopener noreferrer"
-     aria-label="Falar pelo WhatsApp com Márcia Nobre Personal Trainer"
+     aria-label="Falar com Márcia Nobre Personal Trainer no WhatsApp"
      class="whatsapp-float fixed bottom-5 right-5 z-50 bg-[#25D366] hover:bg-[#20bd5a] text-white p-4 rounded-full shadow-lg transition-transform hover:scale-105 flex items-center justify-center">
     <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
       <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
@@ -934,12 +824,12 @@
 
       document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-      // 4. Seleção rápida de programa direto dos cards
-      const programSelect = document.getElementById('program-select');
+      // 4. Seleção rápida dos programas -> Preenche formulário e rola suavemente
+      const programSelect = document.getElementById('client-program');
       const bookingSection = document.getElementById('agendamento');
       const feedbackBox = document.getElementById('booking-feedback');
 
-      document.querySelectorAll('.choose-program-btn').forEach(btn => {
+      document.querySelectorAll('.select-program-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           const programName = btn.getAttribute('data-program');
           if (programSelect && programName) {
@@ -949,37 +839,35 @@
             bookingSection.scrollIntoView({ behavior: 'smooth' });
           }
           if (feedbackBox) {
-            feedbackBox.textContent = `Programa "${programName}" selecionado! Informe seu nome abaixo para enviar pelo WhatsApp.`;
+            feedbackBox.textContent = `Programa "${programName}" selecionado! Complete seu nome e turno preferido abaixo.`;
             feedbackBox.classList.remove('hidden');
           }
         });
       });
 
       // 5. Envio do Agendamento para o WhatsApp (69) 99326-7786
-      const bookingForm = document.getElementById('personal-booking-form');
+      const bookingForm = document.getElementById('marcia-booking-form');
       if (bookingForm) {
         bookingForm.addEventListener('submit', (e) => {
           e.preventDefault();
-          const name = document.getElementById('student-name').value.trim();
-          const program = document.getElementById('program-select').value;
-          const modality = document.getElementById('modality-select').value;
-          const time = document.getElementById('preferred-time').value;
-          const notes = document.getElementById('health-notes').value.trim();
+          const name = document.getElementById('client-name').value.trim();
+          const program = document.getElementById('client-program').value;
+          const shift = document.getElementById('client-shift').value;
+          const notes = document.getElementById('client-notes').value.trim() || 'Nenhuma informada';
 
           if (!name) {
-            feedbackBox.textContent = 'Por favor, informe seu nome antes de enviar a solicitação.';
+            feedbackBox.textContent = 'Por favor, informe seu nome antes de enviar.';
             feedbackBox.classList.remove('hidden');
             return;
           }
 
           const message =
-            `Olá, *Márcia Nobre Treinamento Personalizado*! Meu nome é *${name}*.\n` +
-            `Vim pelo site oficial e gostaria de agendar minha avaliação física:\n\n` +
-            `• *Objetivo:* ${program}\n` +
-            `• *Modalidade:* ${modality}\n` +
-            `• *Turno Preferido:* ${time}\n` +
-            (notes ? `• *Observações de Saúde:* ${notes}\n` : '') +
-            `\nQuais horários você tem disponíveis?`;
+            `Olá, *Márcia Nobre*! Vim pelo site e gostaria de agendar minha *Avaliação Física*:\n\n` +
+            `• *Nome:* ${name}\n` +
+            `• *Programa de Interesse:* ${program}\n` +
+            `• *Turno Preferido:* ${shift}\n` +
+            `• *Observações / Dores:* ${notes}\n\n` +
+            `Quais horários você tem disponíveis?`;
 
           const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(message)}`;
           feedbackBox.textContent = 'Abrindo WhatsApp da Márcia Nobre com sua solicitação...';
@@ -988,12 +876,12 @@
         });
       }
 
-      // 6. Copiar Endereço
+      // 6. Copiar Endereço Completo
       const copyAddrBtn = document.getElementById('copy-address-btn');
       const copyAddrLabel = document.getElementById('copy-address-label');
       if (copyAddrBtn) {
         copyAddrBtn.addEventListener('click', () => {
-          const address = 'Av. Rio Madeira, 3288 - Flodoaldo Pontes Pinto, Porto Velho - RO, CEP 76820-408';
+          const address = 'Av. Rio Madeira, 3288 - Flodoaldo Pontes Pinto / Agenor de Carvalho, Porto Velho - RO, CEP 76820-408';
           const temp = document.createElement('textarea');
           temp.value = address;
           document.body.appendChild(temp);
